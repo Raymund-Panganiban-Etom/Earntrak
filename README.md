@@ -20,3 +20,9 @@ Open the project in Android Studio or build it with the Gradle wrapper. Use JDK 
 ```
 
 The app's application ID is `com.earntrack.app`. Generated Room schema files are kept under `app/schemas/`.
+
+<img width="720" height="1600" alt="EARN2" src="https://github.com/user-attachments/assets/826413a5-7aff-4476-827a-8abdedbfdd10" />
+<img width="720" height="1600" alt="EARN3" src="https://github.com/user-attachments/assets/125166bd-cc87-4388-9d14-a2c84081a0a6" />
+<img width="720" height="1600" alt="EARN" src="https://github.com/user-attachments/assets/0fbc077c-7cb9-474c-b214-50f4af20fc97" />
+<img width="720" height="1600" alt="EARN1" src="https://github.com/user-attachments/assets/6aab024b-5da7-43e7-8153-2f3e38fa4d51" />
+
