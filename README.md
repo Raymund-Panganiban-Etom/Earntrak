@@ -16,7 +16,7 @@
 - **Native Media Integration:** Capture receipts directly through Android's Camera intent or attach existing images via the system **Photo Picker**.
 - **Dashboard & Visual Analytics:** Track spending and earnings across custom periods with interactive **Compose Canvas** analytics charts, plus fast history search and filtering.
 - **Portable ZIP Backups:** Export and restore complete database and photo archives safely through Android's **Storage Access Framework (SAF)**.
-- **Demo Sample Data:** Populate sample entries with one tap to preview the dashboard, charts, and period views immediately.
+- **Demo Sample Data:** Populate sample entries with one tap to preview the dashboard, charts, and period views immediately..
 
 ---
 
